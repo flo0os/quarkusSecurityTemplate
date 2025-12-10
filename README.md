@@ -1,10 +1,22 @@
-# quarkusSecurityTemplate
+# QuarkusSecurityTemplate
 
 This project uses Quarkus, the Supersonic Subatomic Java Framework.
+
+It include:
+-- Spring JPA Integration
+-- SwaggerUI
+-- Keycloak openId configuration
+-- Quinoa (Node and npm support for Angular,React...)
 
 If you want to learn more about Quarkus, please visit its website: <https://quarkus.io/>.
 
 ## Running the application in dev mode
+
+In order to run the project a postgres database must be configured to use the default you can run a docker with this command:
+
+```bash
+docker run -d --name postgres_quarkus -e POSTGRES_USER=genesis_user -e POSTGRES_PASSWORD=genesis_pass -e POSTGRES_DB=genesis_db -p 5432:5432 postgres:latest
+```
 
 You can run your application in dev mode that enables live coding using:
 
@@ -12,7 +24,7 @@ You can run your application in dev mode that enables live coding using:
 ./mvnw quarkus:dev
 ```
 
-> **_NOTE:_**  Quarkus now ships with a Dev UI, which is available in dev mode only at <http://localhost:8080/q/dev/>.
+> **_NOTE:_** Quarkus now ships with a Dev UI, which is available in dev mode only at <http://localhost:8080/q/dev/>.
 
 ## Packaging and running the application
 
@@ -69,7 +81,6 @@ If you want to learn more about building native executables, please consult <htt
 Quinoa codestart added a tiny Vite app in src/main/webui. The page is configured to be visible on <a href="/quinoa">/quinoa</a>.
 
 [Related guide section...](https://quarkiverse.github.io/quarkiverse-docs/quarkus-quinoa/dev/index.html)
-
 
 ### REST
 
